@@ -4,10 +4,10 @@ arr = [10, 25, 8, 45, 12]'''
 
 arr = [10,20,40,60,80,90]
 
-larg = arr[0]
+largest = arr[0]
 
 for i in range(len(arr)):
-    if arr[i] > larg:
-        larg = arr[i]
+    if arr[i] > largest:
+        largest = arr[i]
 
-print(larg)
+print(largest)

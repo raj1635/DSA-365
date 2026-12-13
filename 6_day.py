@@ -33,11 +33,12 @@ Input: strs = ["act","pots","tops","cat","stop","hat"]
 Output: [["hat"],["act", "cat"],["stop", "pots", "tops"]]'''
 
 
-strs = ["act","pots","tops","cat","stop","hat"]
-d = {}
+'''strs = ["act","pots","tops","cat","stop","hat"]
+
+d ={}
 for word in strs:
     key = "".join(sorted(word))
-    if key not in d :
+    if key not in d:
         d[key] = []
     d[key].append(word)
-print(list(d.values()))
+print(list(d.values()))'''

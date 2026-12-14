@@ -45,10 +45,15 @@ Task: Check whether target exists in the array without using the in operator.
 arr = [10, 20, 30, 40, 50]
 target = 30
 
-
+'''
 for i in arr:
     if i == target :
         print("Target in list.")
     else:
-        print("Target not in list.")
+        print("Target not in list.)"'''
 
+
+for i in range(len(arr)):
+    if arr[i] == target:
+        print(i)
+        

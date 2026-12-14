@@ -16,22 +16,27 @@ Input: nums = [7,7], k = 1
 
 Output: [7]'''
 
-nums = [1, 2, 2, 3, 3, 3]
+
+
+
+nums = [5, 5, 5, 2, 2, 3]
 k = 2
 
-d = {}
+# Step 1: Count frequency
+freq = {}
 
-# Count frequency
 for num in nums:
-    if num not in d:
-        d[num] = 0
-    d[num] += 1
+    if num in freq:
+        freq[num] += 1
+    else:
+        freq[num] = 1
 
-# Sort numbers by frequency
-sorted_nums = sorted(d, key=d.get, reverse=True)
+print("Frequency:", freq)
 
-# Get top k elements
+# Step 2: Sort by frequency (highest first)
+sorted_nums = sorted(freq, key=freq.get, reverse=True)
+
+# Step 3: Get the top k elements
 result = sorted_nums[:k]
 
-print(result)
-
+print("Answer:", result)

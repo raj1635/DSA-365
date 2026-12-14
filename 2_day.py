@@ -19,7 +19,7 @@ arr = [10,40,60,70,30,80,75]
 largest = float("-inf")
 slargest = float("-inf")
 
-for i in range (0,len(arr)):
+for i in range(0,len(arr)):
     if arr[i] > largest:
         slargest = largest
         largest =arr[i]

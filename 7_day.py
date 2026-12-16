@@ -21,22 +21,12 @@ Output: [7]'''
 
 nums = [5, 5, 5, 2, 2, 3]
 k = 2
-
-# Step 1: Count frequency
-freq = {}
-
-for num in nums:
-    if num in freq:
-        freq[num] += 1
+f = {}
+for i in nums:
+    if i in f:
+        f[i] += 1
     else:
-        freq[num] = 1
+        f[i] = 1
 
-print("Frequency:", freq)
-
-# Step 2: Sort by frequency (highest first)
-sorted_nums = sorted(freq, key=freq.get, reverse=True)
-
-# Step 3: Get the top k elements
-result = sorted_nums[:k]
-
-print("Answer:", result)
+result = sorted(f,key=f.get,reverse = True)
+print(result[:k])

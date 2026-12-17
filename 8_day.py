@@ -12,5 +12,22 @@ Input: s = "Was it a car or a cat I saw?"
 Output: true
 '''
 
+'''
+import re
 s = "Was it a car or a cat I saw?"
 
+x = re.sub(r'[^a-zA-Z0-9]','',s).lower()
+
+if x == x[::-1]:
+    print(True)
+else:
+    print(False)
+'''
+
+s = "Was it a car or a cat I saw?"
+newstr = ""
+
+for char in s:
+    if char.isalnum():
+        newstr += char.lower()
+print(newstr == newstr[::-1])

@@ -1,45 +1,22 @@
-'''Encode and Decode Strings
+'''Best Time to Buy and Sell Stock
 
-Design an algorithm to encode a list of strings to a string. The encoded string is then sent over the network and is decoded back to the original list of strings.
+You are given an integer array prices where prices[i] is the price of NeetCoin on the ith day.
 
-Machine 1 (sender) has the function:
+You may choose a single day to buy one NeetCoin and choose a different day in the future to sell it.
 
-String encode(List<String> strs) {
-    // ... your code
-    return encoded_string;
-}
-Machine 2 (receiver) has the function:
-
-List<String> decode(String encoded_string) {
-    // ... your code
-    return decoded_strs;
-}
-So Machine 1 does:
-
-String encoded_string = encode(strs);
-and Machine 2 does:
-
-List<String> decoded_strs = decode(encoded_string);
-decoded_strs in Machine 2 should be the same as the input strs in Machine 1.
-
-Implement the encode and decode methods.
+Return the maximum profit you can achieve. You may choose to not make any transactions, in which case the profit would be 0.
 
 Example 1:
 
-Input: strs = ["Hello","World"]
+Input: prices = [10,1,5,6,7,1]
 
-Output: ["Hello","World"]
-Explanation:
-
-Solution solution = new Solution();
-String encoded_string = solution.encode(strs);
-
-// Machine 1 ---encoded_string---> Machine 2
-
-List<String> decoded_strs = solution.decode(encoded_string);
+Output: 6
+Explanation: Buy prices[1] and sell prices[4], profit = 7 - 1 = 6.
 
 Example 2:
 
-Input: strs = [""]
+Input: prices = [10,8,7,5,2]
 
-Output: [""]'''
+Output: 0'''
+
+prices=[7,1,5,3,6,4]

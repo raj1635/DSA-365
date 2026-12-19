@@ -19,11 +19,12 @@ Input: prices = [10,8,7,5,2]
 
 Output: 0'''
 
-prices=[7,1,5,3,6,4]
-res = 0
+prices = [10,1,5,6,7,1]
+
+max_profit = 0
 for i in range(len(prices)):
-    buy = prices[i]
     for j in range(i+1,len(prices)):
-        sell = prices[j]
-        res = max(res,sell -buy)
-print(res)
+        if prices[j] > prices[i]:
+            profit = prices[j] - prices[i]
+            max_profit = max(max_profit,profit)
+print(max_profit)

@@ -1,31 +1,15 @@
-'''Valid Parentheses
-You are given a string s consisting of the following characters: '(', ')', '{', '}', '[' and ']'.
+#  Write a Python program to find the longest substring without repeating characters
+# ************
 
-The input string s is valid if and only if:
+text = "abcabcbb"
 
-Every open bracket is closed by the same type of close bracket.
-Open brackets are closed in the correct order.
-Every close bracket has a corresponding open bracket of the same type.
-Return true if s is a valid string, and false otherwise.
-
-Example 1:
-
-Input: s = "[]"
-
-Output: true
-Example 2:
-
-Input: s = "([{}])"
-
-Output: true'''
-
-s = "([{}])"
-
-t  = set(s)
-r = len(s)
-x  = r/2
-
-if x == len(t):
-    print(True)
-else:
-    print(False)
+seen = set()
+left = 0
+max_length = 0
+for right in range(len(text)):
+    while text[right] in seen:
+        seen.remove(text[left])
+        left += 1
+    seen.add(text[right])
+    max_length = max(max_length,right - left + 1)
+print("Longest substring length:",max_length)
